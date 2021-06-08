@@ -1,3 +1,2 @@
-# June 2021
-Individuals Business EOPS API dependencies upgrade and Play 28  
-Service deployed to ET and Production
+# 7th June 2021
+Dependencies Updated (PLAY 28, SBT 1.5.0) 🛠️
